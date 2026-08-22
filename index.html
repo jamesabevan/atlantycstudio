@@ -29,8 +29,8 @@
 
   <!-- HERO -->
   <section class="hero">
-    <h1>AI doesn&rsquo;t fail on its own.<br>It fails on ungoverned work.</h1>
-    <p class="hero-sub hero-sub--strong">We build and service the work layer that makes a company legible.<br><span class="hero-circle">We give your AI context.</span></p>
+    <h1>AI doesn&rsquo;t fail on its own.<br>It fails on messy work.</h1>
+    <p class="hero-sub hero-sub--strong">We organise your teams, processes, and decisions into a layer AI can read.<br><span class="hero-circle">We give your AI context.</span></p>
     <div class="hero-actions">
       <a href="contact.html" class="btn btn-primary">Start a conversation</a>
       <a href="#approach" class="btn btn-ghost">See how we work</a>
@@ -67,33 +67,28 @@
   <div class="pin-stack">
   <section class="machine" id="work">
     <div class="machine-inner">
-      <p class="section-label">The machine that allows work to happen properly</p>
-      <h2>Exist. Assign. Track. Complete. Review.</h2>
+      <p class="section-label">How work works</p>
+      <h2>Intake. Planning. Execution. Reporting.</h2>
       <ol class="machine-steps">
         <li>
           <span class="step-index">01</span>
-          <h3>Exist</h3>
+          <h3>Intake</h3>
           <p>The work has to be captured somewhere real. Without a record, accountability goes wandering - the ask lives in a Slack DM until it dies in scrollback.</p>
         </li>
         <li>
           <span class="step-index">02</span>
-          <h3>Assign</h3>
+          <h3>Planning</h3>
           <p>Someone owns it, explicitly. Not "whoever picks it up" - a name, a commitment, a date that can be checked against later.</p>
         </li>
         <li>
           <span class="step-index">03</span>
-          <h3>Track</h3>
-          <p>Progress is visible as it happens, not reconstructed from memory the night before a status meeting.</p>
+          <h3>Execution</h3>
+          <p>Progress stays visible as it happens, not reconstructed from memory the night before a status meeting. And the work closes with a record of what actually happened - not a verbal summary that quietly rewrites the timeline.</p>
         </li>
         <li>
           <span class="step-index">04</span>
-          <h3>Complete</h3>
-          <p>The work closes with a record of what actually happened - not a verbal summary that quietly rewrites the timeline.</p>
-        </li>
-        <li>
-          <span class="step-index">05</span>
-          <h3>Review</h3>
-          <p>The business learns whether it was worth it, and estimates next time, calibrated against what actually happened rather than optimism.</p>
+          <h3>Reporting</h3>
+          <p>The business learns whether it was worth it, and estimates next time - calibrated against what actually happened rather than optimism.</p>
         </li>
       </ol>
     </div>
@@ -204,7 +199,6 @@
     <h2>Tell us where your work goes to <span class="fade-out">disappear</span>.</h2>
     <p class="contact-lead">One department is enough to start. We'll show you what a governed layer looks like for it.</p>
     <div class="contact-actions">
-      <a href="mailto:hello@atlantycstudio.com" class="btn btn-primary btn-large">hello@atlantycstudio.com</a>
       <a href="contact.html" class="btn btn-primary btn-large">Get in touch</a>
       <a href="#" class="btn btn-primary btn-large">Start a conversation</a>
     </div>
@@ -215,7 +209,37 @@
 <footer class="footer">
   <img src="assets/logo/wordmark-white-cropped.svg" alt="Atlantyc Studio" height="28" class="footer-mark">
   <p class="footer-copyright">&copy; 2026 Atlantyc Studio. Governed work, for leaders and their AI.</p>
+  <p class="footer-links"><a href="terms.html">Terms &amp; Conditions</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
 </footer>
+
+<script>
+(function () {
+  var favicon = document.querySelector('link[rel="icon"]');
+  var BLACK = 'assets/logo/mark-black-cropped.svg';
+  var WHITE = 'assets/logo/mark-white-cropped.svg';
+  var isWhite = false;
+  var ticking = false;
+
+  function update() {
+    ticking = false;
+    var el = document.elementFromPoint(window.innerWidth / 2, 1);
+    var overDark = !!(el && el.closest('.machine'));
+    if (overDark !== isWhite) {
+      isWhite = overDark;
+      favicon.href = isWhite ? WHITE : BLACK;
+    }
+  }
+
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(update);
+    }
+  }, { passive: true });
+
+  update();
+})();
+</script>
 
 </body>
 </html>

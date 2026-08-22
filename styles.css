@@ -124,7 +124,7 @@ section > * + * { margin-top: 1.1em; }
 .hero-sub {
   font-size: 19px;
   color: var(--muted);
-  max-width: 640px;
+  max-width: 700px;
   margin-left: auto;
   margin-right: auto;
   text-align: center;
@@ -260,7 +260,7 @@ section > * + * { margin-top: 1.1em; }
   margin: 56px 0 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 28px;
 }
 .machine-steps li {
@@ -678,6 +678,19 @@ section > * + * { margin-top: 1.1em; }
   margin-top: 20px;
   max-width: 520px;
 }
+.form-hero-alt {
+  font-size: 15px;
+  color: var(--muted);
+  margin-top: 14px;
+  max-width: 520px;
+}
+.form-hero-alt a {
+  color: var(--ink);
+  font-weight: 500;
+}
+.form-hero-alt .at-symbol {
+  color: var(--accent);
+}
 .contact-form {
   margin-top: 48px;
   display: flex;
@@ -776,6 +789,56 @@ section > * + * { margin-top: 1.1em; }
   font-size: 17px;
   color: var(--muted);
   line-height: 1.65;
+}
+
+/* LEGAL PAGE (terms.html) */
+.legal-content {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px 100px;
+}
+.legal-content > * + * {
+  margin-top: 22px;
+}
+.legal-content p {
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.legal-content h2 {
+  font-size: 24px;
+  color: var(--ink);
+  margin-top: 44px;
+}
+.legal-content h3 {
+  font-size: 18px;
+  color: var(--ink);
+  margin-top: 28px;
+}
+.legal-content ul {
+  margin: 0;
+  padding-left: 22px;
+}
+.legal-content li {
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.legal-content li + li {
+  margin-top: 8px;
+}
+.legal-content a {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.legal-fineprint {
+  font-size: 14px !important;
+  color: var(--muted);
+}
+.legal-divider {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 12px 0 0;
 }
 
 /* WEDGE */
@@ -939,6 +1002,18 @@ section > * + * { margin-top: 1.1em; }
 .footer-copyright {
   font-size: 13px;
   color: rgba(255, 254, 250, 0.5);
+}
+.footer-links {
+  margin-top: 12px;
+}
+.footer-links a {
+  font-size: 13px;
+  color: rgba(255, 254, 250, 0.5);
+  text-decoration: underline;
+  transition: color 0.15s;
+}
+.footer-links a:hover {
+  color: var(--paper);
 }
 
 /* RESPONSIVE */
